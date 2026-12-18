@@ -35,46 +35,28 @@ a:hover {
   gap: 8px;
   align-items: start;
 }
+
 .portfolio img {
   width: 100%;
   height: auto;
   display: block;
 }
-.portfolio img:nth-child(1) {
-  grid-column: span 7;
-}
-.portfolio img:nth-child(2) {
-  grid-column: span 5;
-}
-.portfolio img:nth-child(3) {
-  grid-column: span 4;
-}
-.portfolio img:nth-child(4) {
+
+.portfolio .hero {
   grid-column: span 8;
 }
-.portfolio img:nth-child(5) {
-  grid-column: span 6;
-}
-.portfolio img:nth-child(6) {
-  grid-column: span 6;
-}
-.portfolio img:nth-child(7) {
-  grid-column: span 8;
-}
-.portfolio img:nth-child(8) {
+
+.portfolio .product {
   grid-column: span 4;
 }
-.portfolio img:nth-child(9) {
-  grid-column: span 5;
-}
-.portfolio img:nth-child(10) {
-  grid-column: span 7;
-}
+
 @media (max-width: 700px) {
   .portfolio {
     grid-template-columns: 1fr;
   }
-  .portfolio img {
+
+  .portfolio .hero,
+  .portfolio .product {
     grid-column: auto;
   }
 }
