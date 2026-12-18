@@ -27,5 +27,36 @@
   <img class="product" src="22.jpg" alt="">
   <img class="hero" src="29.jpeg" alt="">
   </div>
+  <script>
+  const portfolio = document.querySelector('.portfolio');
+
+  let isDragging = false;
+  let startX = 0;
+  let startY = 0;
+  let offsetX = 0;
+  let offsetY = 0;
+
+  portfolio.addEventListener('mousedown', (event) => {
+    isDragging = true;
+    startX = event.clientX - offsetX;
+    startY = event.clientY - offsetY;
+    portfolio.style.cursor = 'grabbing';
+  });
+
+  window.addEventListener('mousemove', (event) => {
+    if (!isDragging) return;
+
+    offsetX = event.clientX - startX;
+    offsetY = event.clientY - startY;
+
+    portfolio.style.transform =
+      `translate(${offsetX}px, ${offsetY}px)`;
+  });
+
+  window.addEventListener('mouseup', () => {
+    isDragging = false;
+    portfolio.style.cursor = 'grab';
+  });
+</script>
 </body>
 </html>
