@@ -34,8 +34,9 @@ a:hover {
   grid-template-columns: repeat(12, 1fr);
   gap: 8px;
   align-items: start;
+  cursor: grab;
+  user-select: none;
 }
-
 .portfolio img {
   width: 100%;
   height: auto;
