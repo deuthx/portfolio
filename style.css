@@ -54,11 +54,15 @@ a:hover {
 
 @media (max-width: 700px) {
   .portfolio {
-    grid-template-columns: 1fr;
+    width: 100%;
+    height: auto;
+    transform: none !important;
   }
 
   .portfolio .hero,
   .portfolio .product {
-    grid-column: auto;
+    position: static;
+    width: 100%;
+    margin-bottom: 8px;
   }
 }
